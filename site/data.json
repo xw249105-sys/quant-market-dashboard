@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 16:26",
+  "updated_at": "2026-12-21 04:09",
   "market_status": "公开数据源，可能延迟",
   "breadth": {
     "up": 16368,
@@ -8,18 +8,18 @@
   "indices": [
     {
       "name": "纳斯达克",
-      "price": 24420.18,
-      "change": 4.14
+      "price": 24888.18,
+      "change": 1.92
     },
     {
       "name": "标普500",
-      "price": 7196.6,
-      "change": 3.19
+      "price": 7301.33,
+      "change": 1.46
     },
     {
       "name": "道琼斯",
-      "price": 48973.79,
-      "change": 2.21
+      "price": 49574.63,
+      "change": 1.23
     },
     {
       "name": "日经225",
