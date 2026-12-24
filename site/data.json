@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 19:39",
+  "updated_at": "2026-12-25 05:20",
   "market_status": "公开数据源，可能延迟",
   "breadth": {
     "up": 16368,
@@ -7,44 +7,44 @@
   },
   "indices": [
     {
-      "name": "纳斯达克",
-      "price": 25028.96,
-      "change": 1.14
+      "name": "道琼斯",
+      "price": 50539.15,
+      "change": 0.86
     },
     {
       "name": "标普500",
-      "price": 7378.44,
-      "change": 0.82
-    },
-    {
-      "name": "道琼斯",
-      "price": 50106.46,
-      "change": 0.65
+      "price": 7430.93,
+      "change": 0.71
     },
     {
       "name": "日经225",
-      "price": 60517.11,
-      "change": 0.53
+      "price": 60615.39,
+      "change": 0.7
+    },
+    {
+      "name": "纳斯达克",
+      "price": 25187.15,
+      "change": 0.63
     },
     {
       "name": "创业板指",
-      "price": 2236.71,
-      "change": 0.42
-    },
-    {
-      "name": "深证成指",
-      "price": 10480.74,
-      "change": 0.42
+      "price": 2238.04,
+      "change": 0.48
     },
     {
       "name": "恒生指数",
-      "price": 22630.99,
-      "change": 0.17
+      "price": 22697.41,
+      "change": 0.46
+    },
+    {
+      "name": "深证成指",
+      "price": 10478.06,
+      "change": 0.39
     },
     {
       "name": "上证指数",
-      "price": 3574.3,
-      "change": -0.12
+      "price": 3583.72,
+      "change": 0.14
     }
   ],
   "sectors": {
