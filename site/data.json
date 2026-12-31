@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 10:49",
+  "updated_at": "2026-12-31 20:27",
   "market_status": "公开数据源，可能延迟",
   "breadth": {
     "up": 16368,
@@ -8,13 +8,18 @@
   "indices": [
     {
       "name": "深证成指",
-      "price": 10439.06,
-      "change": 1.11
+      "price": 10497.77,
+      "change": 1.68
     },
     {
       "name": "创业板指",
-      "price": 2210.8,
-      "change": 0.7
+      "price": 2227.2,
+      "change": 1.45
+    },
+    {
+      "name": "上证指数",
+      "price": 3610.97,
+      "change": 0.76
     },
     {
       "name": "日经225",
@@ -22,14 +27,9 @@
       "change": 0.5
     },
     {
-      "name": "上证指数",
-      "price": 3590.9,
-      "change": 0.2
-    },
-    {
       "name": "恒生指数",
-      "price": 22670.25,
-      "change": -0.24
+      "price": 22773.48,
+      "change": 0.22
     },
     {
       "name": "纳斯达克",
