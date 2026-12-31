@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 20:27",
+  "updated_at": "2027-01-01 05:55",
   "market_status": "公开数据源，可能延迟",
   "breadth": {
     "up": 16368,
@@ -32,19 +32,19 @@
       "change": 0.22
     },
     {
-      "name": "纳斯达克",
-      "price": 24729.82,
-      "change": -0.83
+      "name": "道琼斯",
+      "price": 49520.78,
+      "change": -0.88
     },
     {
       "name": "标普500",
-      "price": 7331.44,
-      "change": -0.84
+      "price": 7265.61,
+      "change": -0.9
     },
     {
-      "name": "道琼斯",
-      "price": 49962.51,
-      "change": -0.98
+      "name": "纳斯达克",
+      "price": 24493.17,
+      "change": -0.96
     }
   ],
   "sectors": {
